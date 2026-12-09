@@ -6,12 +6,12 @@ Please review the project at the links below and suggest a grade using the
 rubric I have provided. Give me a score for each category, an overall 
 suggested grade, specific strengths, and areas to improve. Be specific about the feedback you have provided.
 
-Read Me: https://github.com/kzlly/project-ai-2026/blob/main/README.md
-Sources: https://github.com/kzlly/project-ai-2026/blob/main/SOURCES.md
-Video Script: https://github.com/kzlly/project-ai-2026/blob/main/presentation%202.pdf
-Research Notes: https://github.com/kzlly/project-ai-2026/blob/main/research-notes.md
-Slideshow: https://github.com/kzlly/project-ai-2026/blob/main/CEP146%20NAA%20Project%20AI%202026%20Slides%20Kelly%20Yip%20%26%20Yamin%20Tao.mp4
-YouTube Video: https://www.youtube.com/watch?v=nrHW7HPV19s
+- Read Me: https://github.com/kzlly/project-ai-2026/blob/main/README.md
+- Sources: https://github.com/kzlly/project-ai-2026/blob/main/SOURCES.md
+- Video Script: https://github.com/kzlly/project-ai-2026/blob/main/presentation%202.pdf
+- Research Notes: https://github.com/kzlly/project-ai-2026/blob/main/research-notes.md
+- Slideshow: https://github.com/kzlly/project-ai-2026/blob/main/CEP146%20NAA%20Project%20AI%202026%20Slides%20Kelly%20Yip%20%26%20Yamin%20Tao.mp4
+- YouTube Video: https://www.youtube.com/watch?v=nrHW7HPV19s
 
 ---
 
