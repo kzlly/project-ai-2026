@@ -1,17 +1,17 @@
-Model 1 - Gemini
-Kelly’s Prompt: 
+## Model 1 - Gemini
+### Kelly’s Prompt: 
 You are a high school teacher evaluating a student group project for a communication course about artificial intelligence. The audience for our presentation is for people who are interested in AI and who are worried about their safety. 
 
 Please review the project at the links below and suggest a grade using the 
 rubric I have provided. Give me a score for each category, an overall 
 suggested grade, specific strengths, and areas to improve. Be specific about the feedback you have provided.
 
-Read Me: https://github.com/kzlly/project-ai-2026/blob/main/README.md
-Sources: https://github.com/kzlly/project-ai-2026/blob/main/SOURCES.md
-Video Script: https://github.com/kzlly/project-ai-2026/blob/main/presentation%202.pdf
-Research Notes: https://github.com/kzlly/project-ai-2026/blob/main/research-notes.md
-Slideshow: https://github.com/kzlly/project-ai-2026/blob/main/CEP146%20NAA%20Project%20AI%202026%20Slides%20Kelly%20Yip%20%26%20Yamin%20Tao.mp4
-YouTube Video: https://www.youtube.com/watch?v=nrHW7HPV19s
+- Read Me: https://github.com/kzlly/project-ai-2026/blob/main/README.md
+- Sources: https://github.com/kzlly/project-ai-2026/blob/main/SOURCES.md
+- Video Script: https://github.com/kzlly/project-ai-2026/blob/main/presentation%202.pdf
+- Research Notes: https://github.com/kzlly/project-ai-2026/blob/main/research-notes.md
+- Slideshow: https://github.com/kzlly/project-ai-2026/blob/main/CEP146%20NAA%20Project%20AI%202026%20Slides%20Kelly%20Yip%20%26%20Yamin%20Tao.mp4
+- YouTube Video: https://www.youtube.com/watch?v=nrHW7HPV19s
 
 ---
 
@@ -41,7 +41,8 @@ Please provide:
 - 2–3 specific areas that could be improved
 - Any other comments you think are useful
 Do not assume that missing information exists. If you cannot access a file or verify something in GitHub, clearly mention the limitation instead of guessing.
-Kelly’s Response: 
+
+### Kelly’s Response: 
 ## Suggested Grade Summary
 
 | Rubric Category | Score | Max Points |
@@ -89,7 +90,8 @@ Kelly’s Response:
 
 * **Reference Formatting:** In `README.md`, the three sources appear twice—once as raw URLs under `Sources:` and again in reference style under `References:`. Consolidating them into one clean reference list will make the documentation easier to scan.
 * **Note on Grading:** Because I could not access the GitHub repository overview, commit/issue/PR/discussion logs, `presentation 2.pdf`, or the `.mp4` slide deck, the GitHub Collaboration score reflects only what is verifiable in the accessible text files (`README.md`, `SOURCES.md`, and `research-notes.md`). If you review the repository directly in GitHub, adjust the GitHub Collaboration score based on actual commits, issues/PRs, discussions, and slide/script alignment.
-Yamin’s Prompt: 
+
+### Yamin’s Prompt: 
 You are a college professor teaching an introductory computer science course. Your task is to assess a student group project about Artificial Intelligence.
 Please examine the students’ GitHub repository and YouTube presentation using the grading criteria below. Evaluate the project fairly and give constructive feedback.
 GitHub Repository: https://github.com/kzlly/project-ai-2026
@@ -107,7 +109,7 @@ Three areas that need improvement.
 A short explanation for each score.
 Please be fair and consider the project requirements carefully. Do not assume that missing information exists. If you cannot access a file or verify something in GitHub, clearly mention this limitation instead of guessing.
 
-Yamin’s Response: 
+### Yamin’s Response: 
 Here is the **50-point scale** evaluation of your group project, **Project AI 2026 — *AI Safety*** (Kelly Yip & Yamin Tao), in English:
 
 > **Access & Verification Note:** Because I cannot directly browse or read the live files, commit history, branches, pull requests, issues, or discussion board inside your GitHub repository (`[https://github.com/kzlly/project-ai-2026](https://github.com/kzlly/project-ai-2026)`), I do not assume any unverified repository artifacts exist. This evaluation is based strictly on the verifiable YouTube presentation and the project materials shared in our conversation.
