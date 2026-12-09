@@ -134,7 +134,7 @@ For each category, give a score out of 25 points.
  Check the repository organization, team contributions, commits, branches, pull requests, issues, README, and discussion board.
 Please provide:
 A score for each of the four categories.
-A total score out of 100.
+A total score out of 50.
 Three things the group did well.
 Three areas that need improvement.
 A short explanation for each score.
@@ -191,9 +191,7 @@ Because collaboration evidence is a major requirement and could not be verified,
 Category	Score
 Content & Presentation	12/25
 GitHub Collaboration	6/25
-AI Evaluation Setup	5/25
-Reflection Quality	5/25
-Total	28/100
+Total	28/50
 Three Things the Group Did Well
 
 Selected a relevant AI topic. AI Safety is an important and socially significant issue in modern computing.
