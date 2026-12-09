@@ -1,5 +1,5 @@
-Model 2 - Copilot
-Kelly’s Prompt: 
+## Model 2 - Copilot
+### Kelly’s Prompt: 
 You are a high school teacher evaluating a student group project for a communication course about artificial intelligence. The audience for our presentation is for people who are interested in AI and who are worried about their safety. 
 
 Please review the project at the links below and suggest a grade using the 
@@ -41,7 +41,8 @@ Please provide:
 - 2–3 specific areas that could be improved
 - Any other comments you think are useful
 Do not assume that missing information exists. If you cannot access a file or verify something in GitHub, clearly mention the limitation instead of guessing.
-Kelly’s Response: 
+
+### Kelly’s Response: 
 I can provide a limited evaluation based only on the public information I was able to verify from the GitHub repository homepage, Issues page, Discussions page, and the YouTube page. I could not access the contents of the README, sources file, research notes, PDF script, slide deck, or video transcript through the available tools, so I cannot verify their contents directly.
 
 Category 1: Content & Presentation (25 points)
@@ -120,11 +121,12 @@ Additional Comments
 The collaboration evidence is stronger than what is typical for many introductory GitHub projects because the team used Discussions and Issues to coordinate work. However, from the information I could access, there is limited evidence of branching, pull requests, or multiple contributors committing code/content.
 
 If the README, sources, script, slides, and video contents were made accessible, the Content & Presentation score could potentially change significantly either upward or downward depending on how well the rubric requirements are met.
-Yamin’s Prompt: 
+
+### Yamin’s Prompt: 
 You are a college professor teaching an introductory computer science course. Your task is to assess a student group project about Artificial Intelligence.
 Please examine the students’ GitHub repository and YouTube presentation using the grading criteria below. Evaluate the project fairly and give constructive feedback.
-GitHub Repository: https://github.com/kzlly/project-ai-2026
-YouTube Presentation: https://www.youtube.com/watch?v=nrHW7HPV19s
+- GitHub Repository: https://github.com/kzlly/project-ai-2026
+- YouTube Presentation: https://www.youtube.com/watch?v=nrHW7HPV19s
 For each category, give a score out of 25 points.
 1.Content and Presentation
  Evaluate the accuracy, clarity, organization, relevance, video length, social importance of the topic, discussion question, and participation of team members.
@@ -138,7 +140,7 @@ Three areas that need improvement.
 A short explanation for each score.
 Please be fair and consider the project requirements carefully. Do not assume that missing information exists. If you cannot access a file or verify something in GitHub, clearly mention this limitation instead of guessing.
 
-Yamin’s Response: 
+### Yamin’s Response: 
 I can provide an evidence-based evaluation, but there are significant access limitations.
 
 From the GitHub repository, I was only able to verify that:
