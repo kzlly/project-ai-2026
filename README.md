@@ -14,3 +14,16 @@ URL: (AI Safety Presentation)[]
 
 ## Final Discussion Question
 - Can we truly trust artificial intelligence if we cannot always predict or understand its decisions?
+
+## Links To Our AI Evaluation Files
+
+## All Sources and References
+Sources:
+- https://www.unesco.org/ethics-ai/en/recommendation
+- https://hai.stanford.edu/ai-index
+- https://safe.ai/ai-risk
+
+References:
+AI index | Stanford HAI. (2025). Stanford.Edu. https://hai.stanford.edu/ai-index
+Center for Ai Safety. (2024). AI risks that could lead to catastrophe | CAIS. Safe.Ai. https://safe.ai/ai-risk
+UNESCO. (2026, September 8). The recommendation. Unesco.Org. https://www.unesco.org/ethics-ai/en/recommendation
