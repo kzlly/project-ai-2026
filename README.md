@@ -10,7 +10,7 @@ Our topic, AI Safety, focuses on understanding the risks of artificial intellige
 Our research found that artificial intelligence is advancing quickly, but there are still concerns about privacy, fairness, misinformation, and human control. UNESCO emphasizes ethical and responsible AI, Stanford highlights the gap between AI development and safety measures, and the Center for AI Safety discusses the risks of advanced AI. Overall, AI needs proper safety measures and human oversight to ensure it benefits society.
 
 ## YouTube Link
-URL: (AI Safety Presentation)[https://www.youtube.com/watch?v=nrHW7HPV19s]
+URL: [AI Safety Presentation](https://www.youtube.com/watch?v=nrHW7HPV19s)
 
 ## Final Discussion Question
 - Can we truly trust artificial intelligence if we cannot always predict or understand its decisions?
