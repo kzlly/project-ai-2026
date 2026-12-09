@@ -16,6 +16,8 @@ URL: [AI Safety Presentation](https://www.youtube.com/watch?v=nrHW7HPV19s)
 - Can we truly trust artificial intelligence if we cannot always predict or understand its decisions?
 
 ## Links To Our AI Evaluation Files
+- AI Model 1: https://github.com/kzlly/project-ai-2026/blob/main/ai-evaluation/ai-model-1.md
+- AI Model 2: https://github.com/kzlly/project-ai-2026/blob/main/ai-evaluation/ai-model-2.md
 
 ## All Sources and References
 Sources:
