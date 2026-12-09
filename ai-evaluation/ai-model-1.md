@@ -94,8 +94,8 @@ Do not assume that missing information exists. If you cannot access a file or ve
 ### Yamin’s Prompt: 
 You are a college professor teaching an introductory computer science course. Your task is to assess a student group project about Artificial Intelligence.
 Please examine the students’ GitHub repository and YouTube presentation using the grading criteria below. Evaluate the project fairly and give constructive feedback.
-GitHub Repository: https://github.com/kzlly/project-ai-2026
-YouTube Presentation: https://www.youtube.com/watch?v=nrHW7HPV19s
+- GitHub Repository: https://github.com/kzlly/project-ai-2026
+- YouTube Presentation: https://www.youtube.com/watch?v=nrHW7HPV19s
 For each category, give a score out of 25 points.
 Content and Presentation
  Evaluate the accuracy, clarity, organization, relevance, video length, social importance of the topic, discussion question, and participation of team members.
